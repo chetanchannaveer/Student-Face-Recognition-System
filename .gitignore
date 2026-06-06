@@ -1,0 +1,12 @@
+venv310/
+__pycache__/
+*.pyc
+.env
+db.sqlite3
+.DS_Store
+.vscode/
+.idea/
+media/
+node_modules/
+frontend/node_modules/
+backend/debug_frame.jpg
